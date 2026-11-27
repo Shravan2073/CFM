@@ -6,8 +6,9 @@ Open main.tex in Overleaf (pdfLaTeX) or compile twice locally:
 
 Upload the WHOLE folder, including cover.pdf and screenshots/.
 The report needs no bibliography download or external image resource.
-Missing screenshot images display labeled placeholders and do not cause errors.
-Add the 12 images listed in screenshots/README.txt and recompile.
+All 12 actual UI screenshots are now bundled and inserted automatically.
+The source retains fallback placeholders if an image is later removed.
+To replace an image, use the same filename listed in screenshots/README.txt.
 Contents, figure/table lists and cross-references update automatically.
 
 COVER NOTE
@@ -20,9 +21,17 @@ before submission if those details do not apply to this project.
 REPORT CONTENT
 Abstract; abbreviations; introduction; system analysis; requirements;
 architecture; models; methodology; version/range algorithms; implementation;
-operation; seven UI views; 12 screenshot placeholders; tests and results;
+operation; seven UI views; 12 actual UI screenshots; tests and results;
 limitations; conclusion; future scheduler design; reproduction appendices;
 references to the inspected repository artifacts.
+
+SCREENSHOT CAPTURE
+Captured in Google Chrome through Playwright from a temporary local instance of
+the same project at http://127.0.0.1:8765 with the reference dataset.
+Desktop: 1440x1100. Mobile: 390x844. No unexpected JavaScript page errors.
+See screenshots/capture-manifest.json for exact capture details.
+The malformed-import example uses a deliberately invalid copy of the fixture.
+Source files and the reference dataset were not modified.
 
 ACCURACY
 Working matching/proposals are distinguished from reference policy/baseline data

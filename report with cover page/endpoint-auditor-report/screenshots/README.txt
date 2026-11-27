@@ -1,4 +1,4 @@
-Drop your screenshots here using these exact names:
+All 12 screenshots below are included. Replace them using these exact names:
 
 01-fleet-overview.png       Desktop overview and KPI cards
 02-endpoints.png            Endpoint inventory cards
@@ -16,6 +16,10 @@ Drop your screenshots here using these exact names:
 No source edits are necessary if these PNG filenames are used.
 For JPG/PDF images, change the extension in the corresponding main.tex command.
 Each missing file remains a labeled placeholder.
+
+These are actual Chrome UI captures, with desktop viewport 1440x1100 and mobile
+viewport 390x844. See capture-manifest.json for provenance. The invalid-import
+capture was produced using a deliberately invalid copy of the input bundle.
 
 Launch from endpoint-auditor/ using .\start-ui.ps1, then visit
 http://127.0.0.1:8765. Use the synthetic reference dataset for public screenshots.

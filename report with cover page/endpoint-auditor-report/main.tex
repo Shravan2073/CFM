@@ -3,7 +3,7 @@
 % The supplied PDF's FIRST page is included verbatim as the cover.
 % IMPORTANT: it currently says ToxiFeed; replace cover.pdf with a corrected
 % cover before final submission if those title/course/date details do not apply.
-% Missing screenshot files deliberately render as labeled placeholders.
+% The 12 captured UI screenshots are bundled; missing files fall back to placeholders.
 \documentclass[12pt,a4paper,oneside]{report}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -112,8 +112,8 @@ and planned capabilities. Application-policy evaluation, live baseline scoring,
 risk optimization and the complete audit CLI remain future work. The mandatory
 Phase 2 Hypothesis gate is recorded as blocked. Consequently, reference compliance
 percentages and application decisions are not presented as measured production
-security outcomes. Screenshot locations are provided throughout the report for
-the author to insert project captures.
+security outcomes. Twelve actual browser screenshots are included throughout the
+report, covering the desktop views, evidence dialogs and responsive mobile layout.
 
 \textbf{Keywords:} endpoint inventory, compliance auditing, version comparison,
 vulnerability matching, patch proposals, deterministic evidence, local dashboard.
@@ -1006,10 +1006,19 @@ The repository contains an independently authored counterexample with capacity
 measured performance gain from a completed scheduler~\cite{assumptions}.
 
 \appendix
-\chapter{Screenshot Insertion Guide}
-The report compiles with placeholders when images are absent. Save captures in
+\chapter{Screenshot Files and Replacement Guide}
+Twelve actual UI captures are supplied in the \code{screenshots/} folder and are
+inserted automatically by the existing figure commands. They were captured from
+a temporary local instance of the inspected project using the reference dataset
+and audit date 1 December 2026. The capture manifest records the browser,
+viewport sizes, dataset counts and capture timestamp. The validation-error
+capture uses an intentionally invalid SHA-256 in a copy of the input bundle;
+the source fixture was not changed.
+
+To replace a screenshot, save a new capture in
 the \code{screenshots/} folder using the names in Table~\ref{tab:screenshots};
-the existing \code{\screenshot} command detects each file automatically.
+the existing \code{\screenshot} command detects each file automatically. Missing
+image files fall back to labeled placeholders.
 Use PNG screenshots with readable text and retain the labels that distinguish
 reference data from live matching output. Replace the filename extension in the
 corresponding command if using JPEG or PDF instead.
